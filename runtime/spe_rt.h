@@ -1,4 +1,4 @@
-/* spe_rt.h - instrumentation probe (Idea 1: source-level instrumentation, GCC/Clang).
+/* spe_rt.h - instrumentation probe (source-level instrumentation, GCC/Clang).
  *
  * instrument.py inserts   SPE_PROBE();   as the first statement of every function.
  * The probe declares a guard variable whose cleanup attribute runs spe_leave() when the

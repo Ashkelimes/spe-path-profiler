@@ -1,4 +1,4 @@
-# Idea 1 - source instrumentation.  Needs: gcc (or clang), python3, make.   Run inside Linux/WSL.
+# Source instrumentation.  Needs: gcc (or clang), python3, make.   Run inside Linux/WSL.
 CC     ?= gcc
 CFLAGS ?= -O0 -g -Wall
 SAMPLES = samples

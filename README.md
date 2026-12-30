@@ -1,4 +1,4 @@
-# Idea 1 - Source-level instrumentation (probes inside every function)
+# Source-level instrumentation (probes inside every function)
 
 `tool/instrument.py` rewrites C source files so that **every function body starts with `SPE_PROBE();`**.
 When the program runs, the runtime (`runtime/spe_rt.c`) writes the **event log** (who called whom) and the **path profile**
@@ -21,7 +21,7 @@ pip install matplotlib openpyxl reportlab          # charts, xlsx, PDF
 bash scripts/run_demo.sh            # make, generate inputs, run sample1/sample2, write outputs/ + analysis
 python3 scripts/bench.py --opt O2   # overhead experiment -> outputs/overhead_O2.csv   (also --opt O0)
 python3 scripts/plot_bench.py outputs/overhead_O2.csv outputs/overhead_O2.png
-python3 scripts/build_report.py     # report/Report_Idea1.pdf
+python3 scripts/build_report.py     # report/Report.pdf
 ```
 **Timing note.** These timings were taken with the project on a Windows drive under WSL2 (/mnt/...). On a native Linux filesystem the uninstrumented run is about 10x faster at the largest input, so the same test showed about 11x for full logging (0.38 s against 0.033 s at 461,000 requests).
 
@@ -43,6 +43,6 @@ python3 tool/analyze.py out
 | `scripts/` | `gen_input.py` (input generator), `run_demo.sh`, `bench.py`, `plot_bench.py`, `build_report.py` |
 | `inputs/` | `sample1_default.txt` (922 requests = the sheet3 frequencies), `sample2_n200.txt` |
 | `outputs/sampleN/` | `event_log.txt`, `path_profile.txt`, `cct.txt`, `call_edges.txt`, `function_times.txt`, `analysis/` |
-| `report/Report_Idea1.pdf` | the report with the running example |
+| `report/Report.pdf` | the report with the running example |
 
 Output files: see the header comment of `runtime/spe_rt.c`. Environment variables: `SPE_OUT_DIR`, `SPE_EVENTLOG=0|1`.

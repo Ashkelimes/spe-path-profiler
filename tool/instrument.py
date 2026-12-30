@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-instrument.py - source-to-source instrumenter (Idea 1).
+instrument.py - source-to-source instrumenter.
 
 Inserts a probe  `SPE_PROBE();`  as the FIRST statement inside every function body of
 the given C files, so the instrumentation code lives *inside the functions*.  The probe

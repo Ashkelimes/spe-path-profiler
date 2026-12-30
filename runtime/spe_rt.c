@@ -1,5 +1,5 @@
 /*
- * spe_rt.c - runtime library of the instrumentation (Idea 1).
+ * spe_rt.c - runtime library of the instrumentation.
  *
  * On every function entry/exit it
  *   1. appends a line to the EVENT LOG   (start f / end f, caller, depth, timestamp),

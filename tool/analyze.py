@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-analyze.py - post-processing of an event log (works for Idea 1 and Idea 2).
+analyze.py - post-processing of an event log.
 
 Input : <dir>/event_log.txt   (tab separated: event function caller depth time_ns duration_ns)
 Output (into <dir>/analysis/):

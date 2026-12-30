@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Idea 1 demo: instrument + build, run the samples, analyse.  Usage: bash scripts/run_demo.sh
+# Demo: instrument + build, run the samples, analyse.  Usage: bash scripts/run_demo.sh
 set -euo pipefail
 cd "$(dirname "$0")/.."
 make -s all
