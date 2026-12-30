@@ -1,0 +1,61 @@
+# first 60 events: indentation = call depth
+start main   (called by -)
+  start square   (called by main)
+  end square
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+    start square   (called by f2)
+    end square
+  end f2
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+    start square   (called by f2)
+    end square
+  end f2
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+    start square   (called by f2)
+    end square
+  end f2
+  start f1   (called by main)
+    start square   (called by f1)
+    end square
+    start cube   (called by f1)
+    end cube
+  end f1
+  start square   (called by main)
+  end square
+  start f1   (called by main)
+    start square   (called by f1)
+    end square
+    start cube   (called by f1)
+    end cube
+  end f1
+  start square   (called by main)
+  end square
+  start cube   (called by main)
+  end cube
+  start cube   (called by main)
+  end cube
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+  end f2
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+    start square   (called by f2)
+    end square
+  end f2
+  start f2   (called by main)
+    start cube   (called by f2)
+    end cube
+    start square   (called by f2)
+    end square
+  end f2
+  start f1   (called by main)
+    start square   (called by f1)
+    end square

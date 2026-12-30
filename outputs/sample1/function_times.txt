@@ -1,0 +1,6 @@
+# function	calls	inclusive_us	exclusive_us
+main	1	2365.400	1638.235
+square	608	73.622	73.622
+f2	430	224.547	149.728
+cube	774	89.310	89.310
+f1	245	471.460	414.505

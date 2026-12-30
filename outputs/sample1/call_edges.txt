@@ -1,0 +1,9 @@
+# caller	callee	frequency
+main	cube	99
+main	f1	245
+f1	cube	245
+f1	square	245
+main	f2	430
+f2	square	215
+f2	cube	430
+main	square	148

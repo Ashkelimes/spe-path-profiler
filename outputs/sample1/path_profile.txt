@@ -1,0 +1,8 @@
+# path profile: id  <call path>  frequency   (frequency 0 = static path never executed)
+0  main calls f1 calls clamp  0
+1  main calls cube  99
+2  main calls f1 calls cube  245
+3  main calls f2 calls cube  430
+4  main calls square  148
+5  main calls f1 calls square  245
+6  main calls f2 calls square  215

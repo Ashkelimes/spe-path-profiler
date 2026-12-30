@@ -1,0 +1,16 @@
+digraph callgraph {
+  rankdir=LR; node [shape=box, style=rounded];
+  "main" [label="main\n1 calls\nincl 2365.4 us\nexcl 1638.2 us"];
+  "square" [label="square\n608 calls\nincl 73.6 us\nexcl 73.6 us"];
+  "f2" [label="f2\n430 calls\nincl 224.5 us\nexcl 149.7 us"];
+  "cube" [label="cube\n774 calls\nincl 89.3 us\nexcl 89.3 us"];
+  "f1" [label="f1\n245 calls\nincl 471.5 us\nexcl 414.5 us"];
+  "main" -> "square" [label="148"];
+  "main" -> "f2" [label="430"];
+  "f2" -> "cube" [label="430"];
+  "f2" -> "square" [label="215"];
+  "main" -> "f1" [label="245"];
+  "f1" -> "square" [label="245"];
+  "f1" -> "cube" [label="245"];
+  "main" -> "cube" [label="99"];
+}

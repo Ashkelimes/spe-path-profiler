@@ -1,0 +1,9 @@
+# path profile: id  <call path>  frequency   (frequency 0 = static path never executed)
+0  main calls process calls sort_data calls compare  9485
+1  main calls process calls normalise calls mean  1
+2  main calls process calls stats calls mean  1
+3  main calls process calls normalise calls variance calls mean  1
+4  main calls process calls stats calls variance calls mean  1
+5  main calls report calls median  1
+6  main calls report calls percentile  1
+7  main calls read_data  1

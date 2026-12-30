@@ -1,0 +1,13 @@
+# function	calls	inclusive_us	exclusive_us
+main	1	6558.748	478.031
+read_data	1	460.991	460.991
+process	1	5616.965	140.202
+normalise	1	4.573	2.726
+mean	4	2.123	2.123
+variance	2	2.559	1.504
+sort_data	1	5469.824	2894.982
+compare	9485	2574.842	2574.842
+stats	1	2.366	0.586
+report	1	2.761	2.410
+median	1	0.159	0.159
+percentile	1	0.192	0.192

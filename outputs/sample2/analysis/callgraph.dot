@@ -1,0 +1,29 @@
+digraph callgraph {
+  rankdir=LR; node [shape=box, style=rounded];
+  "main" [label="main\n1 calls\nincl 6558.7 us\nexcl 478.0 us"];
+  "read_data" [label="read_data\n1 calls\nincl 461.0 us\nexcl 461.0 us"];
+  "process" [label="process\n1 calls\nincl 5617.0 us\nexcl 140.2 us"];
+  "normalise" [label="normalise\n1 calls\nincl 4.6 us\nexcl 2.7 us"];
+  "mean" [label="mean\n4 calls\nincl 2.1 us\nexcl 2.1 us"];
+  "variance" [label="variance\n2 calls\nincl 2.6 us\nexcl 1.5 us"];
+  "sort_data" [label="sort_data\n1 calls\nincl 5469.8 us\nexcl 2895.0 us"];
+  "compare" [label="compare\n9485 calls\nincl 2574.8 us\nexcl 2574.8 us"];
+  "stats" [label="stats\n1 calls\nincl 2.4 us\nexcl 0.6 us"];
+  "report" [label="report\n1 calls\nincl 2.8 us\nexcl 2.4 us"];
+  "median" [label="median\n1 calls\nincl 0.2 us\nexcl 0.2 us"];
+  "percentile" [label="percentile\n1 calls\nincl 0.2 us\nexcl 0.2 us"];
+  "main" -> "read_data" [label="1"];
+  "main" -> "process" [label="1"];
+  "process" -> "normalise" [label="1"];
+  "normalise" -> "mean" [label="1"];
+  "normalise" -> "variance" [label="1"];
+  "variance" -> "mean" [label="2"];
+  "process" -> "sort_data" [label="1"];
+  "sort_data" -> "compare" [label="9485"];
+  "process" -> "stats" [label="1"];
+  "stats" -> "mean" [label="1"];
+  "stats" -> "variance" [label="1"];
+  "main" -> "report" [label="1"];
+  "report" -> "median" [label="1"];
+  "report" -> "percentile" [label="1"];
+}

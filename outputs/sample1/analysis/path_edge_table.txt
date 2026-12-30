@@ -1,0 +1,23 @@
+path id	caller	callee	frequency
+0	main	f1	0
+0	f1	clamp	0
+1	main	cube	99
+2	main	f1	245
+2	f1	cube	245
+3	main	f2	430
+3	f2	cube	430
+4	main	square	148
+5	main	f1	245
+5	f1	square	245
+6	main	f2	215
+6	f2	square	215
+
+pivot: sum of frequency by caller (rows) and callee (columns)
+caller	clamp	cube	f1	f2	square	Total
+f1	0	245	0	0	245	490
+f2	0	430	0	0	215	645
+main	0	99	490	645	148	1382
+Grand Total	0	774	490	645	608	2517
+
+note: the per-path table repeats an edge once per path it lies on (as in sheet3);
+call_edges.txt holds the true number of calls per edge.

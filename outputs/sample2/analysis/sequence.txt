@@ -1,0 +1,61 @@
+# first 60 events: indentation = call depth
+start main   (called by -)
+  start read_data   (called by main)
+  end read_data
+  start process   (called by main)
+    start normalise   (called by process)
+      start mean   (called by normalise)
+      end mean
+      start variance   (called by normalise)
+        start mean   (called by variance)
+        end mean
+      end variance
+    end normalise
+    start sort_data   (called by process)
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)
+      end compare
+      start compare   (called by sort_data)

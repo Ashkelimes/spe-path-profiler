@@ -1,0 +1,12 @@
+Validation of path_profile.txt against event_log.txt
+
+PASS path 0   main calls process calls sort_data calls compare profile=9485    event_log=9485   
+PASS path 1   main calls process calls normalise calls mean profile=1       event_log=1      
+PASS path 2   main calls process calls stats calls mean     profile=1       event_log=1      
+PASS path 3   main calls process calls normalise calls variance calls mean profile=1       event_log=1      
+PASS path 4   main calls process calls stats calls variance calls mean profile=1       event_log=1      
+PASS path 5   main calls report calls median                profile=1       event_log=1      
+PASS path 6   main calls report calls percentile            profile=1       event_log=1      
+PASS path 7   main calls read_data                          profile=1       event_log=1      
+pairing: all start/end events balanced
+RESULT: PASS

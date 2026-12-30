@@ -1,0 +1,11 @@
+Validation of path_profile.txt against event_log.txt
+
+PASS path 0   main calls f1 calls clamp                     profile=0       event_log=0      
+PASS path 1   main calls cube                               profile=99      event_log=99     
+PASS path 2   main calls f1 calls cube                      profile=245     event_log=245    
+PASS path 3   main calls f2 calls cube                      profile=430     event_log=430    
+PASS path 4   main calls square                             profile=148     event_log=148    
+PASS path 5   main calls f1 calls square                    profile=245     event_log=245    
+PASS path 6   main calls f2 calls square                    profile=215     event_log=215    
+pairing: all start/end events balanced
+RESULT: PASS

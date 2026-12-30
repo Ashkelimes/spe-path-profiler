@@ -1,0 +1,17 @@
+# calling-context tree: one line per distinct call path
+main                   calls=1        inclusive_us=6558.748     exclusive_us=478.031
+  process              calls=1        inclusive_us=5616.965     exclusive_us=140.202
+    normalise          calls=1        inclusive_us=4.573        exclusive_us=2.726
+      mean             calls=1        inclusive_us=0.545        exclusive_us=0.545
+      variance         calls=1        inclusive_us=1.302        exclusive_us=0.780
+        mean           calls=1        inclusive_us=0.522        exclusive_us=0.522
+    sort_data          calls=1        inclusive_us=5469.824     exclusive_us=2894.982
+      compare          calls=9485     inclusive_us=2574.842     exclusive_us=2574.842
+    stats              calls=1        inclusive_us=2.366        exclusive_us=0.586
+      mean             calls=1        inclusive_us=0.523        exclusive_us=0.523
+      variance         calls=1        inclusive_us=1.257        exclusive_us=0.724
+        mean           calls=1        inclusive_us=0.533        exclusive_us=0.533
+  read_data            calls=1        inclusive_us=460.991      exclusive_us=460.991
+  report               calls=1        inclusive_us=2.761        exclusive_us=2.410
+    median             calls=1        inclusive_us=0.159        exclusive_us=0.159
+    percentile         calls=1        inclusive_us=0.192        exclusive_us=0.192

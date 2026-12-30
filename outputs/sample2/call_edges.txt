@@ -1,0 +1,15 @@
+# caller	callee	frequency
+main	report	1
+report	percentile	1
+report	median	1
+main	process	1
+process	stats	1
+stats	variance	1
+variance	mean	2
+stats	mean	1
+process	sort_data	1
+sort_data	compare	9485
+process	normalise	1
+normalise	variance	1
+normalise	mean	1
+main	read_data	1

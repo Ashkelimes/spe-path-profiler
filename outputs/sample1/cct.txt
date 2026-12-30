@@ -1,0 +1,10 @@
+# calling-context tree: one line per distinct call path
+main                   calls=1        inclusive_us=2365.400     exclusive_us=1638.235
+  cube                 calls=99       inclusive_us=11.683       exclusive_us=11.683
+  f1                   calls=245      inclusive_us=471.460      exclusive_us=414.505
+    cube               calls=245      inclusive_us=28.929       exclusive_us=28.929
+    square             calls=245      inclusive_us=28.026       exclusive_us=28.026
+  f2                   calls=430      inclusive_us=224.547      exclusive_us=149.728
+    cube               calls=430      inclusive_us=48.698       exclusive_us=48.698
+    square             calls=215      inclusive_us=26.121       exclusive_us=26.121
+  square               calls=148      inclusive_us=19.475       exclusive_us=19.475
