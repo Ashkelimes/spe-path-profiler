@@ -123,6 +123,8 @@ P("<b>Reading the numbers.</b> Time grows linearly with the input for every conf
   (" For Idea 2 the post-processing is a separate, offline cost that grows with the log size (python parsing of the raw records)." if IDEA == 2 else
    " For Idea 1 the profile tree is kept in memory, so 'probe-only' gives the full path profile without writing the event log."))
 
+if IDEA == 1:
+    P("<b>Where these were measured.</b> These timings were taken with the project on a Windows drive under WSL2 (/mnt/...). On a native Linux filesystem the uninstrumented run is about 10x faster at the largest input, so the same test showed about 11x for full logging (0.38 s against 0.033 s at 461,000 requests).")
 P("5. Limitations and next steps", H1)
 for t in (["Recursion and object orientation are out of scope: the shadow stack is bounded and recursion deeper than 2048 frames stops with an error message; the static path list cuts a path at a repeated function.",
            "Function pointers and calls through macros are not visible to the static call graph (they still appear in the dynamic profile, flagged 'not in the static call graph').",
@@ -136,6 +138,7 @@ for t in (["Recursion and object orientation are out of scope: the shadow stack 
 P("6. How to replicate", H1)
 CODE("""git clone %s && cd %s
 sudo apt install gcc g++ make python3 binutils graphviz     # (WSL/Ubuntu)
+python3 -m venv .venv && . .venv/bin/activate               # needs python3-venv
 pip install matplotlib openpyxl reportlab                   # optional: charts, xlsx, this PDF
 bash scripts/run_demo.sh                                    # build, run samples, write outputs/
 python3 scripts/bench.py --opt O2 && python3 scripts/plot_bench.py outputs/overhead_O2.csv outputs/overhead_O2.png""" %

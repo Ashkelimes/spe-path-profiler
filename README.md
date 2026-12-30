@@ -14,11 +14,17 @@ Linux or WSL (Ubuntu): `gcc make python3`. Optional: `graphviz`, and `pip instal
 
 ## Replicate
 ```bash
+git clone https://github.com/Ashkelimes/spe-path-profiler && cd spe-path-profiler
+sudo apt install gcc make python3 python3-venv graphviz
+python3 -m venv .venv && . .venv/bin/activate      # Ubuntu 24.04 blocks a system-wide pip install
+pip install matplotlib openpyxl reportlab          # charts, xlsx, PDF
 bash scripts/run_demo.sh            # make, generate inputs, run sample1/sample2, write outputs/ + analysis
 python3 scripts/bench.py --opt O2   # overhead experiment -> outputs/overhead_O2.csv   (also --opt O0)
 python3 scripts/plot_bench.py outputs/overhead_O2.csv outputs/overhead_O2.png
 python3 scripts/build_report.py     # report/Report_Idea1.pdf
 ```
+**Timing note.** These timings were taken with the project on a Windows drive under WSL2 (/mnt/...). On a native Linux filesystem the uninstrumented run is about 10x faster at the largest input, so the same test showed about 11x for full logging (0.38 s against 0.033 s at 461,000 requests).
+
 Instrument your own program:
 ```bash
 python3 tool/instrument.py my.c other.c -o build/my_src          # also writes spe_static_paths.c
