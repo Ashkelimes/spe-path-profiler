@@ -11,7 +11,7 @@ from reportlab.platypus import Image, PageBreak, Paragraph, Preformatted, Simple
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IDEA = 1 if os.path.exists(os.path.join(ROOT, "tool", "instrument.py")) else 2
-REPO = os.environ.get("REPO_URL", "[GitHub repository URL - to be filled in]")
+REPO = os.environ.get("REPO_URL", "https://github.com/Ashkelimes/spe-path-profiler")
 O = lambda *p: os.path.join(ROOT, "outputs", *p)
 rd = lambda p, n=None: "".join(open(p, encoding="utf-8").readlines()[:n]).rstrip()
 ss = getSampleStyleSheet()
@@ -139,7 +139,7 @@ sudo apt install gcc g++ make python3 binutils graphviz     # (WSL/Ubuntu)
 pip install matplotlib openpyxl reportlab                   # optional: charts, xlsx, this PDF
 bash scripts/run_demo.sh                                    # build, run samples, write outputs/
 python3 scripts/bench.py --opt O2 && python3 scripts/plot_bench.py outputs/overhead_O2.csv outputs/overhead_O2.png""" %
-     (REPO, "idea%d_..." % IDEA))
+     (REPO, REPO.rstrip("/").split("/")[-1]))
 os.makedirs(os.path.join(ROOT, "report"), exist_ok=True)
 out = os.path.join(ROOT, "report", "Report_Idea%d.pdf" % IDEA)
 SimpleDocTemplate(out, pagesize=A4, leftMargin=2 * cm, rightMargin=2 * cm, topMargin=1.8 * cm, bottomMargin=1.8 * cm,
