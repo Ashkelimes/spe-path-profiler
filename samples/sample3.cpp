@@ -1,5 +1,5 @@
 // sample3.cpp - tiny C++ program (bonus: free functions + member functions; OO is out of scope
-// of the assignment, this only shows that the compiler-hook tool also copes with C++ names).
+// of the assignment, this only shows that the compiler-hook tool also copes with C++ names)
 #include <cstdio>
 #include <cstdlib>
 
